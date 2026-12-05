@@ -1,2 +1,2 @@
-version: 0.22.6.1
+version: 0.22.7.1
 prerelease: false
