@@ -144,13 +144,13 @@ modules:
     sources:
       - type: file
         only-arches: [x86_64]
-        url: https://github.com/imputnet/helium-linux/releases/download/0.23.0.1/helium-0.23.0.1-x86_64_linux.tar.xz
-        sha256: b6b6969a51b22738d598e6353ec86c21f4c69f9bf1308ca3cf18b577ade8fc20
+        url: https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-x86_64_linux.tar.xz
+        sha256: 2c20396cfabe9d554503f6c754b7d646e015d9f260780b09565efd876c6c579d
         dest-filename: helium-linux.tar.xz
       - type: file
         only-arches: [aarch64]
-        url: https://github.com/imputnet/helium-linux/releases/download/0.23.0.1/helium-0.23.0.1-arm64_linux.tar.xz
-        sha256: 50dfb983ed7dc6aa8c737494aebd24fddefccbb6f7a09af7299eb1e5cfceae97
+        url: https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-arm64_linux.tar.xz
+        sha256: fbf72c4a0d2b3e19dcd33ef02f2e95865cffaaba8fccd886acdb5aec36653427
         dest-filename: helium-linux.tar.xz
         
       - type: file
